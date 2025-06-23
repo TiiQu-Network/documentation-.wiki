@@ -8,7 +8,7 @@ _For detailed implementation notes and source code explanations, please refer to
 
 **2. TruthTech Overview**
 
- **Purpose:**
+ ***Purpose:***
 We believe freedom begins with the ability to think critically — and that requires access to reliable, verifiable information. Today’s flood of misinformation, amplified by misused emerging technologies, threatens that freedom. If we lose the ability to question and verify, future generations risk making decisions based on manipulation, not truth.
 
 TruthTech exists to protect this freedom. It transforms complex knowledge into digestible insights, compares sources to identify consensus or contradiction, and empowers everyone to access, evaluate, and contribute to trustworthy information — for the benefit of all.
