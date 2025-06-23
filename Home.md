@@ -6,20 +6,20 @@ _For detailed implementation notes and source code explanations, please refer to
 
 ***
 
-## **2. TruthTech Overview**
+**2. TruthTech Overview**
 
-### ## **Purpose:**
+ **Purpose:**
 We believe freedom begins with the ability to think critically — and that requires access to reliable, verifiable information. Today’s flood of misinformation, amplified by misused emerging technologies, threatens that freedom. If we lose the ability to question and verify, future generations risk making decisions based on manipulation, not truth.
 
 TruthTech exists to protect this freedom. It transforms complex knowledge into digestible insights, compares sources to identify consensus or contradiction, and empowers everyone to access, evaluate, and contribute to trustworthy information — for the benefit of all.
 
-### Intro:
+Intro:
 
 TruthTech is TiiQu's technology stack designed to fight misinformation by enabling traceable, verified knowledge.
 This section provides an overview of our architecture and how each tool contributes to our mission — from ingesting and structuring data to enabling fact-checking and trustworthy access.
 
 
-## 3. pdf2qa
+3. pdf2qa
 
 Purpose: pdf2qa is a tool designed to automatically extract high-quality questions and answers from research documents, reports, and other structured texts. Its primary goal is to transform dense, complex information into accessible, question-based formats that enhance discoverability, understanding, and engagement. pdf2qa also operates as a web application, allowing users to:
 
